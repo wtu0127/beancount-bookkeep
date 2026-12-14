@@ -1,0 +1,5 @@
+option "title" "Personal Ledger"
+option "operating_currency" "USD"
+
+include "accounts.beancount"
+include "2026/2026_main.beancount"

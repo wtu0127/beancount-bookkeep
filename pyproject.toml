@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "beancount-bookkeep"
+version = "0.1.0"
+description = "100% local CLI & CSV importers for monthly Beancount bookkeeping (pull, extract, review, finish, balance)."
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+dependencies = [
+    "beancount>=2.3,<3.0",
+    "python-dateutil>=2.8",
+    "titlecase>=2.4",
+]
+
+[project.scripts]
+bookkeep = "beancount_bookkeep.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

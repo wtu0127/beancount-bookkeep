@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.DS_Store
+
+# Never commit personal financial data if someone tests inside this repo
+*.beancount
+!examples/*.beancount
+*.csv
+*.CSV
+data/
+history/
